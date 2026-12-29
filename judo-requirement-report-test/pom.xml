@@ -35,6 +35,7 @@
                     <artifactId>maven-compiler-plugin</artifactId>
                     <version>3.10.1</version>
                     <configuration>
+                        <proc>full</proc>
                         <compilerArgs>
                             <arg>-AreportPath=${project.basedir}/target/classes</arg>
                         </compilerArgs>
