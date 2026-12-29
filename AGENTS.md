@@ -82,9 +82,9 @@ judo-requirement-report/
 - **Maven 3.9.4** with Maven Wrapper
 - **JUnit Jupiter 5.5.1** — testing framework
 - **Hamcrest 2.2** — matcher-based test assertions
-- **Mockito 4.8.0** — mocking framework
-- **JaCoCo 0.8.12** — code coverage
-- **Lombok 1.18.34** — boilerplate reduction
+- **Mockito 5.25.0** — mocking framework
+- **JaCoCo 0.8.16** — code coverage
+- **Lombok 1.18.48** — boilerplate reduction
 - **SLF4J 2.0.16 + Logback 1.5.12** — logging
 - **flatten-maven-plugin 1.3.0** — CI-friendly `${revision}` version handling
 - **maven-bundle-plugin 5.1.8** — OSGi bundle support
